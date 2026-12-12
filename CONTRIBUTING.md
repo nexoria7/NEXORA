@@ -11,7 +11,7 @@ Thank you for considering a contribution to NEXORA.
 ## Development setup
 
 ```bash
-git clone https://github.com/jsjshsbehjejwkwkaosoj828/NEXORA.git
+git clone https://github.com/nexoria7/NEXORA.git
 cd NEXORA
 python -m venv .venv
 pip install -e ".[dev]"

@@ -60,7 +60,7 @@ The project follows a **local-first** approach. Core information is stored in a 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/jsjshsbehjejwkwkaosoj828/NEXORA.git
+git clone https://github.com/nexoria7/NEXORA.git
 cd NEXORA
 ```
 
